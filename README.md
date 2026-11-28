@@ -150,3 +150,4 @@ Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto 
 ## Documentação técnica
 
 - [Arquitetura do sistema](docs/arquitetura.md)
+- [Motor de regras e validações](docs/motor-de-regras.md)
