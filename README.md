@@ -119,3 +119,29 @@ Este é um **projeto de fãs independente e não oficial**, inspirado em *Avatar
 Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto de estudo, desenvolvimento web e portfólio.
 
 > O código foi publicado para consulta. Nenhuma licença de reutilização foi definida neste repositório até o momento.
+
+## Demonstração da aplicação
+
+![Página inicial do Hexatombe Avatar](docs/screenshots/landing.png)
+
+### Construção do personagem
+
+| Identidade | Arquétipo |
+| :---: | :---: |
+| ![Identidade](docs/screenshots/identidade.png) | ![Arquétipo](docs/screenshots/arquetipo.png) |
+| Personalização narrativa e elemental | Escolha de talentos e vantagens |
+
+| Atributos e recursos | Perícias |
+| :---: | :---: |
+| ![Atributos](docs/screenshots/atributos.png) | ![Perícias](docs/screenshots/pericias.png) |
+| Distribuição de pontos e recursos de combate | Treinamento e especialização |
+
+| Habilidades de combate | Exploração |
+| :---: | :---: |
+| ![Habilidades](docs/screenshots/habilidades-combate.png) | ![Exploração](docs/screenshots/exploracao.png) |
+| Construção de técnicas e cálculo de custos | Orçamento independente de exploração |
+
+| Prévia do personagem | Exportação em PDF |
+| :---: | :---: |
+| ![Prévia](docs/screenshots/previa.png) | ![PDF exportado](docs/screenshots/pdf-export.png) |
+| Revisão dos dados da ficha | Documento personalizado com paginação dinâmica |
