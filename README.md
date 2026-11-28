@@ -141,6 +141,9 @@ Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto 
 | ![Habilidades](docs/screenshots/habilidades-combate.png) | ![Exploração](docs/screenshots/exploracao.png) |
 | Construção de técnicas e cálculo de custos | Orçamento independente de exploração |
 
+## Documentação técnica
+
+- [Arquitetura do sistema](docs/arquitetura.md)
 | Prévia do personagem | Exportação em PDF |
 | :---: | :---: |
 | ![Prévia](docs/screenshots/previa.png) | ![PDF exportado](docs/screenshots/pdf-export.png) |
