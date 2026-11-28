@@ -163,3 +163,29 @@ Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto 
 - [Persistência de dados e exportação](docs/persistencia-e-exportacao.md)
 - [Processo de desenvolvimento](docs/processo-de-desenvolvimento.md)
 - [Testes e homologação](docs/testes-e-homologacao.md)
+
+## Licença
+
+O código próprio deste projeto é disponibilizado sob a licença MIT, permitindo seu estudo, utilização, modificação e distribuição.
+
+Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+
+## Direitos autorais e referências
+
+Hexatombe: Avatar é um projeto de fãs independente e não oficial, desenvolvido para fins recreativos, educacionais e de portfólio.
+
+O projeto não possui afiliação, patrocínio ou endosso dos responsáveis pelas obras que o inspiraram.
+
+As marcas, personagens, imagens e demais materiais pertencentes a terceiros permanecem sujeitos aos direitos e às licenças de seus respectivos titulares.
+
+A licença MIT não concede direitos sobre essas propriedades intelectuais.
+
+## Autor
+
+**Henrique Machado Souza**
+
+Desenvolvedor Full Stack com ênfase em Back-end.
+
+- [GitHub](https://github.com/Rickmachado05)
+- [LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/)
+- Portfólio profissional (em breve)
