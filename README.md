@@ -108,7 +108,7 @@ npm run lint
 
 - [x] Salvamento local automático e recuperação da ficha em edição.
 - [x] Exportação/importação de dados da ficha em JSON (aguardando testes manuais).
-- [ ] Refinamentos de acessibilidade e experiência em telas menores.
+- [x] Refinamentos de acessibilidade e experiência em telas menores.
 - [ ] Testes adicionais de compatibilidade e impressão dos PDFs.
 - [x] Publicação de uma demonstração online na Vercel.
 
