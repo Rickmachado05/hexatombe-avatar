@@ -151,3 +151,8 @@ Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto 
 
 - [Arquitetura do sistema](docs/arquitetura.md)
 - [Motor de regras e validações](docs/motor-de-regras.md)
+- ## Documentação técnica
+
+- [Arquitetura do sistema](docs/arquitetura.md)
+- [Motor de regras e validações](docs/motor-de-regras.md)
+- [Persistência de dados e exportação](docs/persistencia-e-exportacao.md)
