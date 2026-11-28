@@ -162,3 +162,4 @@ Desenvolvido por [Rickmachado05](https://github.com/Rickmachado05) como projeto 
 - [Motor de regras e validações](docs/motor-de-regras.md)
 - [Persistência de dados e exportação](docs/persistencia-e-exportacao.md)
 - [Processo de desenvolvimento](docs/processo-de-desenvolvimento.md)
+- [Testes e homologação](docs/testes-e-homologacao.md)
