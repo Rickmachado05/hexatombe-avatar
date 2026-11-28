@@ -1,19 +1,30 @@
 # Hexatombe: Avatar
 
-**Criador de fichas de personagem para RPG**, desenvolvido com React, TypeScript e Vite. O projeto combina uma interface temática inspirada nos quatro elementos com regras de combate, personalização de técnicas e exportação de fichas em PDF.
+**Criador de fichas de personagem para a campanha de RPG Hexatombe: Avatar**, desenvolvido com React, TypeScript e Vite. O projeto combina uma interface temática inspirada nos quatro elementos com regras de combate, personalização de técnicas e exportação de fichas em PDF.
 
 > **Status:** beta pública — versão inicial do criador de personagens, publicada na Vercel e em testes com jogadores. Algumas regras são propostas de *playtest* e podem ser ajustadas pelo mestre.
 
-### 🌐 Experimente o aplicativo
+## Crie sua ficha
 
-**[Abrir Hexatombe: Avatar — versão online](https://hexatombe-avatar.vercel.app/)**
+**[Abrir o criador de fichas no navegador](https://hexatombe-avatar.vercel.app/)**
 
-Sem instalação: crie seu personagem no navegador, exporte o pergaminho em PDF ou salve a ficha editável em JSON. O código-fonte está disponível neste repositório.
+1. **Monte o personagem.** Escolha o elemento, preencha a identidade, distribua os recursos e configure as técnicas. Confira a ficha na aba **Prévia**.
+2. **Salve uma cópia editável.** Use **Exportar JSON**. Para continuar depois, inclusive em outro dispositivo, abra **Importar ficha JSON** na página inicial e selecione o arquivo.
+3. **Leve a ficha para a mesa.** Use **Gerar ficha em PDF** para consultar ou imprimir o pergaminho.
+
+O criador é exclusivo da campanha **Hexatombe: Avatar**. A experiência de criá-lo inspirou a ideia do [Portal do Mestre](https://github.com/Rickmachado05/portal-do-mestre), um projeto separado. Hoje não há integração entre os dois aplicativos.
 
 ## Funcionalidades
 
 - **Identidade:** nome, elemento, retrato e história do personagem.
 - **Cinco identidades elementais:** Água, Terra, Fogo, Ar e Não Dobrador, com temas visuais próprios.
+- **Prévia:** consulta da ficha montada antes da exportação.
+- **PDF dinâmico:** geração A4 com no mínimo quatro seções (resumo de combate, atributos e perícias, técnicas H06/passiva, exploração PX/história). Preserva as manchas de sangue, molduras rituais douradas e linhas da cor do elemento. Descrições longas ganham páginas adicionais sem cortes; apenas os resumos de consulta rápida podem ser abreviados.
+- **JSON editável:** exporte a ficha completa (incluindo elemento, retrato, cinco técnicas e passiva) e importe-a novamente no editor, em outro navegador ou dispositivo.
+- **Interface mobile completa:** em celulares, as sete abas viram uma navegação por etapas com progresso e seletor nativo; campos e recursos adaptam-se ao toque, cartões de habilidade não têm rolagem interna, botões Anterior/Próxima ficam acessíveis no rodapé e exportações JSON/PDF continuam disponíveis. A folha `src/HexatombeMobile.css` é carregada por último para preservar o layout desktop. Compatível também com smartphones em paisagem e telas touch compactas.
+
+## Regras de playtest da campanha
+
 - **Arquétipos e vantagens:** Ofensivo, Defensor, Controlador e Suporte, com talentos T02. Além disso, cada personagem pode escolher uma das oito vantagens universais V01, independentemente do arquétipo.
 - **Recursos:** HP, Energia (EN), CA Base, Ataque Base e regeneração calculados pelos PR, sem perfis fixos de combate. O Ataque Básico continua com nome e descrição editáveis.
 - **Derivação D01:** opcional, quando pelo menos um atributo chega a 12. Escolha Resistência (+3 HP), Reserva (+5 EN) ou Potência (+1 dano fixo no Ataque Básico), com atributo justificativo e anotação narrativa. Os bônus D01 não custam PR, não concedem CA nem bônus de acerto. Os valores seguem candidatos ao playtest de Avatar.
@@ -22,10 +33,31 @@ Sem instalação: crie seu personagem no navegador, exporte o pergaminho em PDF 
 - **Habilidades de combate (H06):** cinco técnicas ativas com construção e custos de PC automáticos para dano, cura, escudo, mitigação, controle e bônus de CA; modificadores de alvos, ativação, duração e alcance, com limites e custo de Energia (EN).
 - **Passiva (H04.1):** uma habilidade automática de combate com gatilho, benefício, frequência limitada e custo próprio de PC.
 - **Técnicas de exploração (H06):** até três técnicas adicionais, compradas com PX independentes de PC, com classes de potência, escopo, duração, repetição e custo de EN.
-- **Prévia:** consulta da ficha montada antes da exportação.
-- **PDF dinâmico:** geração A4 com no mínimo quatro seções (resumo de combate, atributos e perícias, técnicas H06/passiva, exploração PX/história). Preserva as manchas de sangue, molduras rituais douradas e linhas da cor do elemento. Descrições longas ganham páginas adicionais sem cortes; apenas os resumos de consulta rápida podem ser abreviados.
-- **JSON editável:** exporte a ficha completa (incluindo elemento, retrato, cinco técnicas e passiva) e importe-a novamente no editor, em outro navegador ou dispositivo.
-- **Interface mobile completa:** em celulares, as sete abas viram uma navegação por etapas com progresso e seletor nativo; campos e recursos adaptam-se ao toque, cartões de habilidade não têm rolagem interna, botões Anterior/Próxima ficam acessíveis no rodapé e exportações JSON/PDF continuam disponíveis. A folha `src/HexatombeMobile.css` é carregada por último para preservar o layout desktop. Compatível também com smartphones em paisagem e telas touch compactas.
+
+### Preenchimento por aba
+
+1. Escolha o elemento do personagem.
+2. Preencha a identidade e adicione um retrato, se desejar. Não existe mais seleção de perfil de combate.
+3. Na aba **Arquétipo**, escolha um dos quatro arquétipos do Ímpeto, um de seus três talentos T02 e uma vantagem universal V01. A vantagem não consome PC/PX e não ocupa espaço de habilidade.
+4. Na aba **Atributos**, distribua os 32 PA da escala piloto Avatar A01 entre os oito atributos (base 8, teto 14), escolha uma derivação D01 se houver atributo 12+ e distribua **20 PR** entre HP, Energia, CA Base, Ataque Base e regeneração. A ficha parte de **130 HP/120 EN** e soma automaticamente os investimentos e a derivação escolhida. A01 é experimental.
+5. Na aba **Perícias**, distribua 6 PT da escala piloto Avatar A01: Não treinado (+0), Treinado (+2) ou Especialista (+4).
+6. Na aba **Habilidades**, construa as cinco técnicas ativas e uma passiva. Elas compartilham o orçamento fixo da campanha: **100 PC de Avatar** (experimental).
+7. Na aba **Exploração**, crie até três técnicas independentes, usando os **35 PX de Avatar** (experimental).
+8. Revise o resultado em **Prévia**.
+9. Clique em **Exportar JSON** para salvar a ficha editável e em **Gerar ficha em PDF** para imprimir o pergaminho completo atualizado (atributos, perícias, T02/V01/D01, cinco ativas, passiva, PX e história). O texto longo é paginado automaticamente.
+10. Para recuperar uma ficha, clique em **Importar ficha JSON** na página inicial (ou **Importar JSON** no editor) e escolha o arquivo exportado. A importação substitui o rascunho atual após confirmação.
+
+**Escala Avatar A01 (novembro de 2026):** mantém a configuração de habilidades de 100 PC e 35 PX, enquanto atualiza as bases de atributos e recursos para 130 HP, 120 EN, 32 PA, 20 PR e 6 PT. Os custos de PR continuam iguais ao livro: +3 HP/PR, +5 EN/PR e custos progressivos de CA, Ataque e regeneração. Exemplos de alocação: equilibrado 136 HP/130 EN/CA 10 (15 PR usados); defensor 145 HP/120 EN/CA 11 (19 PR); suporte 130 HP/180 EN/CA 10 (18 PR). Os exemplos não representam classes obrigatórias. **Importante:** importar JSON de antes da A01 recalcula HP/EN sob as bases atuais; o editor avisa antes de substituir o rascunho.
+
+## Arquivos, rascunhos e compatibilidade
+
+**Salvamento de rascunho:** o editor salva automaticamente a ficha em edição no armazenamento local deste navegador, incluindo retrato, técnicas e passiva. Ao reabrir o site no mesmo navegador, é possível continuar a edição. Isso não é backup em nuvem: limpar os dados do navegador pode apagar o rascunho. **Exporte JSON para manter um arquivo editável independente**; o PDF serve para consulta e impressão, não para reimportação.
+
+**Compatibilidade:** fichas antigas podem conter a propriedade `classe` (Lutador, Linha de Frente ou Conjurador). Ela é aceita para leitura mas ignorada pelo criador atual, que não a exporta mais. JSONs que continham `perfilHabilidades: "introducao"` podem ser reabertos; passam a utilizar a única configuração atual, `avatar`, ao importar e exportar. A ausência de `derivacaoD01` em JSONs anteriores é aceita como nenhuma derivação; quando uma derivação está presente, ela precisa ter um atributo de sustentação com valor 12+.
+
+**PDF:** utiliza exclusivamente a construção atual Ímpeto A01; os modelos legados continuam sendo aceitos apenas para importar JSONs antigos. A página 1 resume os recursos e o combate; a página 2 detalha atributos, perícias e escolhas; a página 3 (ou mais) apresenta cinco ativas e passiva; a página 4 (ou mais) cobre técnicas de exploração e história. Os textos integrais de descrição, gatilho, limites e história são preservados, enquanto os resumos de consulta rápida podem ser abreviados. **O JSON continua sendo o formato editável para backup e reabertura.**
+
+**Formato do JSON:** arquivo identificado por `formato: "hexatombe-avatar-ficha"`, `versaoFormato: 1` e o objeto `ficha`. O editor valida a estrutura antes de substituir os dados atuais e aceita também o objeto de rascunho v1 sem invólucro. Os campos novos `escalaAvatar`, `atributosImpeto`, `derivacaoD01`, `recursosImpeto`, `arquetipoImpeto`, `talentoArquetipo`, `vantagemUniversal`, `periciasImpeto`, `perfilHabilidades`, `ativasImpeto`, `passivaImpeto` e `exploracaoImpeto` são opcionais para preservar a importação de JSON antigos. O valor legado `abaAtiva: "combate"` é convertido para a aba `atributos`. O limite de importação é 8 MB.
 
 ## Tecnologias
 
@@ -63,29 +95,6 @@ Para executar a verificação de lint disponível no projeto:
 npm run lint
 ```
 
-## Como usar
-
-1. Escolha o elemento do personagem.
-2. Preencha a identidade e adicione um retrato, se desejar. Não existe mais seleção de perfil de combate.
-3. Na aba **Arquétipo**, escolha um dos quatro arquétipos do Ímpeto, um de seus três talentos T02 e uma vantagem universal V01. A vantagem não consome PC/PX e não ocupa espaço de habilidade.
-4. Na aba **Atributos**, distribua os 32 PA da escala piloto Avatar A01 entre os oito atributos (base 8, teto 14), escolha uma derivação D01 se houver atributo 12+ e distribua **20 PR** entre HP, Energia, CA Base, Ataque Base e regeneração. A ficha parte de **130 HP/120 EN** e soma automaticamente os investimentos e a derivação escolhida. A01 é experimental.
-5. Na aba **Perícias**, distribua 6 PT da escala piloto Avatar A01: Não treinado (+0), Treinado (+2) ou Especialista (+4).
-6. Na aba **Habilidades**, construa as cinco técnicas ativas e uma passiva. Elas compartilham o orçamento fixo da campanha: **100 PC de Avatar** (experimental).
-7. Na aba **Exploração**, crie até três técnicas independentes, usando os **35 PX de Avatar** (experimental).
-8. Revise o resultado em **Prévia**.
-9. Clique em **Exportar JSON** para salvar a ficha editável e em **Gerar ficha em PDF** para imprimir o pergaminho completo atualizado (atributos, perícias, T02/V01/D01, cinco ativas, passiva, PX e história). O texto longo é paginado automaticamente.
-10. Para recuperar uma ficha, clique em **Importar ficha JSON** na página inicial (ou **Importar JSON** no editor) e escolha o arquivo exportado. A importação substitui o rascunho atual após confirmação.
-
-**Escala Avatar A01 (novembro de 2026):** mantém a configuração de habilidades de 100 PC e 35 PX, enquanto atualiza as bases de atributos e recursos para 130 HP, 120 EN, 32 PA, 20 PR e 6 PT. Os custos de PR continuam iguais ao livro: +3 HP/PR, +5 EN/PR e custos progressivos de CA, Ataque e regeneração. Exemplos de alocação: equilibrado 136 HP/130 EN/CA 10 (15 PR usados); defensor 145 HP/120 EN/CA 11 (19 PR); suporte 130 HP/180 EN/CA 10 (18 PR). Os exemplos não representam classes obrigatórias. **Importante:** importar JSON de antes da A01 recalcula HP/EN sob as bases atuais; o editor avisa antes de substituir o rascunho. 
-
-**Salvamento de rascunho:** o editor salva automaticamente a ficha em edição no armazenamento local deste navegador, incluindo retrato, técnicas e passiva. Ao reabrir o site no mesmo navegador, é possível continuar a edição. Isso não é backup em nuvem: limpar os dados do navegador pode apagar o rascunho. **Exporte JSON para manter um arquivo editável independente**; o PDF serve para consulta e impressão, não para reimportação.
-
-**Compatibilidade:** fichas antigas podem conter a propriedade `classe` (Lutador, Linha de Frente ou Conjurador). Ela é aceita para leitura mas ignorada pelo criador atual, que não a exporta mais. JSONs que continham `perfilHabilidades: "introducao"` podem ser reabertos; passam a utilizar a única configuração atual, `avatar`, ao importar e exportar. A ausência de `derivacaoD01` em JSONs anteriores é aceita como nenhuma derivação; quando uma derivação está presente, ela precisa ter um atributo de sustentação com valor 12+.
-
-**PDF:** utiliza exclusivamente a construção atual Ímpeto A01; os modelos legados continuam sendo aceitos apenas para importar JSONs antigos. A página 1 resume os recursos e o combate; a página 2 detalha atributos, perícias e escolhas; a página 3 (ou mais) apresenta cinco ativas e passiva; a página 4 (ou mais) cobre técnicas de exploração e história. Os textos integrais de descrição, gatilho, limites e história são preservados, enquanto os resumos de consulta rápida podem ser abreviados. **O JSON continua sendo o formato editável para backup e reabertura.**
-
-**Formato do JSON:** arquivo identificado por `formato: "hexatombe-avatar-ficha"`, `versaoFormato: 1` e o objeto `ficha`. O editor valida a estrutura antes de substituir os dados atuais e aceita também o objeto de rascunho v1 sem invólucro. Os campos novos `escalaAvatar`, `atributosImpeto`, `derivacaoD01`, `recursosImpeto`, `arquetipoImpeto`, `talentoArquetipo`, `vantagemUniversal`, `periciasImpeto`, `perfilHabilidades`, `ativasImpeto`, `passivaImpeto` e `exploracaoImpeto` são opcionais para preservar a importação de JSON antigos. O valor legado `abaAtiva: "combate"` é convertido para a aba `atributos`. O limite de importação é 8 MB. A compatibilidade automática com o **Portal do Mestre** depende de integração específica no importador daquela plataforma.
-
 ## Organização
 
 - `src/App.tsx`: interface e regras do criador de personagens.
@@ -102,8 +111,6 @@ npm run lint
 - [ ] Refinamentos de acessibilidade e experiência em telas menores.
 - [ ] Testes adicionais de compatibilidade e impressão dos PDFs.
 - [x] Publicação de uma demonstração online na Vercel.
-
-Ferramentas de preparação e gerenciamento de mesa podem ser desenvolvidas futuramente como um módulo separado.
 
 ## Sobre o projeto
 
